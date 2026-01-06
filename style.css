@@ -1,0 +1,172 @@
+.navbar{
+   background-color:white;
+   height: 80px;
+   display: flex;
+   justify-content: space-between;
+   position: fixed;
+   top: 0px;
+   width: 84vw;
+   
+}
+body{
+    margin: 0 8vw 0 8vw ;
+}
+#logo{
+    display:flex;
+}
+#logo img{
+    height: 80px;
+}
+#logo p{
+    font-size: x-large;
+    font-weight: bolder;
+    color: green;
+}
+#menu{
+    display: flex;
+    align-items: center;   
+}
+#menu a{
+    font-size: x-large;
+    margin-right: 25px;
+    cursor: pointer;
+    text-decoration:none ;
+}
+#menu a:hover{
+    color: rgb(18, 131, 20);
+    scale: 1.1;
+}
+
+#signin{
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+  
+}
+#signin a{
+    font-size:x-large;
+     margin-right: 20px;
+     text-decoration:none ;
+}
+#signin button{
+    font-size: larger;
+    height: 40px;
+    width: 110px;
+    border-radius: 20px;
+    margin-top: 8px;
+    background-color: rgb(38, 126, 11);
+    color: aliceblue;
+    cursor: pointer;
+}
+#signin button:hover{
+    background-color:rgba(75, 162, 89, 0.8) ;
+}
+#signin a:hover{
+    color: green;
+}
+.start{
+    font-size: x-large;
+    display: flex;
+    justify-content: center;
+    background-color:rgb(8, 82, 16);
+    height: 100px;
+    color: white;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 100px;
+}
+.start button{
+    font-size: large;
+    margin-left: 20px;
+    border-radius: 30px;
+    height: 30px;
+    background-color:rgb(8, 82, 16);
+    border-color: white;
+    color: white;
+    cursor: pointer;
+}
+.start button:hover{
+    background-color:rgba(75, 162, 89, 0.8) ;
+    
+}
+.landing-card{
+    margin-top: 20px;
+    display: flex;
+   background-color: aliceblue;
+    height: 450px;
+     border-radius: 20px;  
+}
+.text1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+ width: 100vw;
+ margin:0 10px 0 10px;
+}
+.text1 button{
+ height: 35px;
+ width: 90px;
+ border-radius: 30px;
+ background-color: green;
+ color: white;
+}
+.text1 button:hover{
+    background-color:rgba(75, 162, 89, 0.8) ;
+}
+.photo1 img{
+    width: 45vw;
+    height: 450px;
+    border-radius: 20px;
+}
+.text2{
+    background-color: green;
+    height: 70px;
+    width: 80vw;
+    font-size: larger;
+    color: #e5e4e4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    border-radius: 10px;
+    
+   
+}
+.text2 p{
+    margin: 10px;
+}
+.cards{
+    margin-top: 120px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.card{
+    margin: 10px;
+    
+    
+}
+.card img{
+    width: 27vw;
+    border-radius: 10px;
+    
+}
+.card:hover{
+    background-color: rgb(225, 241, 225);
+    cursor: pointer;
+    scale: 1.01;
+    border-radius: 15px;
+}
+footer{
+    background-color: #e5e4e4;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+footer p:hover{
+  border-radius: 10px;
+   background-color: rgba(145, 238, 145,0.5);
+   cursor: pointer;
+   scale: 1.05;
+}
+
+
